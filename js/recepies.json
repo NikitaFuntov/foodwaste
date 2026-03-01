@@ -1,0 +1,207 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Banana Bread",
+      "category": "dessert",
+      "difficulty": "easy",
+      "description": "Perfect for overripe bananas that are too soft to eat",
+      "ingredients": [
+        "bananas",
+        "flour",
+        "sugar",
+        "eggs",
+        "butter",
+        "baking soda",
+        "vanilla extract"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F (175°C)",
+        "Mash 3 ripe bananas in a bowl",
+        "Mix in 1/2 cup melted butter, 3/4 cup sugar, 1 beaten egg, and 1 tsp vanilla",
+        "Add 1 1/2 cups flour and 1 tsp baking soda, mix until combined",
+        "Pour into greased loaf pan and bake for 60 minutes",
+        "Let cool before slicing"
+      ],
+      "prepTime": "15 mins",
+      "cookTime": "60 mins"
+    },
+    {
+      "id": 2,
+      "name": "Vegetable Scrap Soup",
+      "category": "main dish",
+      "difficulty": "easy",
+      "description": "Use vegetable peels and ends that usually get thrown away",
+      "ingredients": [
+        "carrot peels",
+        "onion skins",
+        "celery ends",
+        "potato peels",
+        "garlic",
+        "water",
+        "salt",
+        "pepper"
+      ],
+      "instructions": [
+        "Collect vegetable scraps in a freezer bag until you have 4 cups",
+        "Place scraps in a large pot with 8 cups water",
+        "Add 2 cloves garlic and 1 tsp salt",
+        "Simmer for 2 hours, then strain",
+        "Season with salt and pepper to taste",
+        "Serve hot or use as stock"
+      ],
+      "prepTime": "10 mins",
+      "cookTime": "120 mins"
+    },
+    {
+      "id": 3,
+      "name": "Stale Bread Croutons",
+      "category": "side dish",
+      "difficulty": "very easy",
+      "description": "Transform hard, stale bread into crispy croutons",
+      "ingredients": [
+        "stale bread",
+        "olive oil",
+        "garlic powder",
+        "salt",
+        "italian herbs"
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C)",
+        "Cut stale bread into 1-inch cubes",
+        "Toss with 2 tbsp olive oil, 1 tsp garlic powder, 1/2 tsp salt, and 1 tsp Italian herbs",
+        "Spread on baking sheet in single layer",
+        "Bake for 15-20 minutes until golden and crispy",
+        "Let cool completely before storing"
+      ],
+      "prepTime": "10 mins",
+      "cookTime": "20 mins"
+    },
+    {
+      "id": 4,
+      "name": "Leftover Rice Pudding",
+      "category": "dessert",
+      "difficulty": "easy",
+      "description": "Turn leftover cooked rice into a creamy dessert",
+      "ingredients": [
+        "cooked rice",
+        "milk",
+        "sugar",
+        "cinnamon",
+        "vanilla extract",
+        "raisins"
+      ],
+      "instructions": [
+        "Combine 2 cups cooked rice with 2 cups milk in saucepan",
+        "Add 1/4 cup sugar and 1/2 cup raisins",
+        "Simmer for 25-30 minutes, stirring frequently",
+        "When thick and creamy, remove from heat",
+        "Stir in 1 tsp vanilla extract and 1/2 tsp cinnamon",
+        "Serve warm or chilled"
+      ],
+      "prepTime": "5 mins",
+      "cookTime": "30 mins"
+    },
+    {
+      "id": 5,
+      "name": "Wilted Greens Pesto",
+      "category": "sauce",
+      "difficulty": "easy",
+      "description": "Revive wilted herbs and greens into flavorful pesto",
+      "ingredients": [
+        "wilted basil",
+        "spinach",
+        "garlic",
+        "olive oil",
+        "parmesan cheese",
+        "pine nuts",
+        "lemon juice"
+      ],
+      "instructions": [
+        "Combine 2 cups wilted greens, 2 cloves garlic, 1/4 cup pine nuts in food processor",
+        "Pulse until finely chopped",
+        "With processor running, slowly add 1/2 cup olive oil",
+        "Add 1/2 cup grated parmesan and 1 tbsp lemon juice",
+        "Process until smooth",
+        "Season with salt to taste"
+      ],
+      "prepTime": "10 mins",
+      "cookTime": "0 mins"
+    },
+    {
+      "id": 6,
+      "name": "Overripe Fruit Smoothie",
+      "category": "beverage",
+      "difficulty": "very easy",
+      "description": "Blend overripe fruits into a nutritious smoothie",
+      "ingredients": [
+        "bananas",
+        "berries",
+        "yogurt",
+        "milk",
+        "honey",
+        "spinach"
+      ],
+      "instructions": [
+        "Peel and slice 2 overripe bananas",
+        "Add 1 cup mixed berries (fresh or frozen)",
+        "Add 1/2 cup yogurt and 1 cup milk",
+        "Add handful of spinach (optional)",
+        "Blend until smooth",
+        "Add honey to taste if needed"
+      ],
+      "prepTime": "5 mins",
+      "cookTime": "0 mins"
+    },
+    {
+      "id": 7,
+      "name": "Potato Peel Chips",
+      "category": "snack",
+      "difficulty": "easy",
+      "description": "Crispy snacks from potato peels that usually get discarded",
+      "ingredients": [
+        "potato peels",
+        "olive oil",
+        "paprika",
+        "salt",
+        "garlic powder"
+      ],
+      "instructions": [
+        "Preheat oven to 400°F (200°C)",
+        "Wash potato peels thoroughly and pat dry",
+        "Toss with 2 tbsp olive oil, 1 tsp paprika, 1/2 tsp garlic powder, and salt",
+        "Spread on baking sheet in single layer",
+        "Bake for 10-15 minutes until crispy",
+        "Watch carefully to prevent burning"
+      ],
+      "prepTime": "10 mins",
+      "cookTime": "15 mins"
+    },
+    {
+      "id": 8,
+      "name": "Leftover Vegetable Frittata",
+      "category": "main dish",
+      "difficulty": "medium",
+      "description": "Use any leftover vegetables in this versatile egg dish",
+      "ingredients": [
+        "eggs",
+        "leftover vegetables",
+        "onion",
+        "cheese",
+        "milk",
+        "salt",
+        "pepper"
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C)",
+        "Chop 2 cups assorted vegetables and 1/2 onion",
+        "Sauté vegetables in oven-safe skillet until tender",
+        "Whisk 6 eggs with 1/4 cup milk, salt, and pepper",
+        "Pour eggs over vegetables, top with 1/2 cup shredded cheese",
+        "Bake for 20-25 minutes until set"
+      ],
+      "prepTime": "15 mins",
+      "cookTime": "25 mins"
+    }
+  ]
+}

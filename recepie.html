@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recepie Book</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="bar">
+                    <div class="bar-logo">
+                        <img src="resources/logo.png" alt="" class="bar-logo-img">
+                        <p class="bar-logo-txt"></p>
+                    </div>
+                    <div class="bar-line">
+                        <a href="#" class="bar-line-link">Solution ⌄</a>
+                        <a href="#1" class="bar-line-link">Facts</a>
+                        <a href="#2" class="bar-line-link">Reasons</a>
+                        <a href="" class="bar-line-button">
+                            <p class="bar-line-button-text">Recepies</p>
+                        </a>
+                    </div>
+            </div>
+        </div>
+    </header>
+    <div class="searchbar">
+        <div class="container">
+            <h1 class="searchbar-main">Search for the recepies just by typing the ingridient</h1>
+            <div class="searchbar-search">
+                <input class="searchbar-search-bar" type="text" placeholder="For example banana... " id="searchInput">
+                <button class="searchbar-search-button" id="searchButton">Search!</button>
+            </div>
+            <div class="searchbar-result" id="recipeResults">
+                <h2 class="searchbar-result-txt">
+                    Found recepies:
+                </h2>
+                <p class="searchbar-result-noresult" id="noResult" >No recipes found. Try searching for different ingredients!</p>
+                <div class="searchbar-result-card">
+
+                </div>
+            </div>
+        </div>
+    </div>
+        <script src="js/main.js"></script>
+        
+</body>
+</html>
